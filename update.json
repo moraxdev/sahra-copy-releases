@@ -1,14 +1,14 @@
 {
   "windows": {
-    "version": "0.5.1",
-    "build": 10,
-    "notes": "New app icon.",
+    "version": "0.5.2",
+    "build": 11,
+    "notes": "Fixes the white frame around the copy window.",
     "force": false,
     "minBuild": 0,
     "installer": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra-copy-releases/main/installers/SahraCopy-Setup-0.5.1.exe",
-      "signature": "33366e26476e05c7624cf36487972fb0b03e58292b441e7f944b411dd8a54c19993363915e5d95d4a103bc5f607f6cfe66aaffb2f8ac3b8483d9323f4dc0460c",
-      "size": 3824270
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra-copy-releases/main/installers/SahraCopy-Setup-0.5.2.exe",
+      "signature": "591a89bc5cf6828ea72910cebd5d14898719e5c45243f36eed3389565b13e667a28461fe1831392a685460dee8ad37c7fdee0cfeca9471866c6e9fd95052fc07",
+      "size": 3896912
     }
   }
 }
